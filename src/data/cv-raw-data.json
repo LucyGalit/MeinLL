@@ -5,18 +5,18 @@
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
-    "experience": "Professional Experience",
-    "education": "Education",
-    "keyFacts": "Key facts",
-    "skills": "Skills",
+    "experience": "Erfarung",
+    "education": "Ausbildung",
+    "keyFacts": "Kernkompetenzen",
+    "skills": "Kentnisse",
     "softSkills": "Relevante Weiterbildungen & Zertifikate",
-    "languages": "Languages",
-    "generalInformation": "General Information"
+    "languages": "Schprache",
+    "generalInformation": "Other Info"
   },
   "person": {
     "firstName": "Liudmyla",
     "lastName": "Schicker",
-    "jobTitle": "Junior Data/Business Analyst",
+    "jobTitle": "Junior Data/Business Analystin",
     "email": "liudmyla.galytska@gmail.com",
     "phone": "+43 664 1357499",
     "address": "Brauquartier 19, T 7, 8055 Graz",
@@ -56,7 +56,8 @@
     {
       "role": "Technische Vorausbildung Kurs `Coding und more`",
       "company": "ZAM Graz",
-      "start": "2026-10"
+      "start": "2026-10",
+      "end": "2027 - 01"
     },
     {
       "role": "Deutschkurse B1 und B2",
@@ -134,7 +135,7 @@
     }
   ],
   "skills": ["Projektmanagementmethoden: Agile, Scrum, Kanban, Waterfall, XP, PMBOK, SAFe", "Projektmanagementtools: Jira, Redmine, Asana, Trello, Basecamp, Pivotal, Teamwork, Resource Guru", "CRM & Businesssoftware: HubSpot, NetSuite, QuickBooks, Microsoft Dynamics NAV", "Content-Management-Systeme: WordPress, Drupal, Craft CMS, ExpressionEngine, Shopify", "Weitere IT-Kenntnisse: Google Workspace, Excel, Toggl, Hubstaff, HelloSign"],
-  "softSkills": ["June 2026 – Certified SAFe® 6 Advanced Scrum Master", "2018 Scrum Fundamentals Certified, – on Srumstudy.com, ID 608570", "2017 Agile & Scrum Foundation – AgileAces", "2017 PMBOK & SBOK Training – https://www.udemy.com/certificate/UC-AHMUPDM6", "2014 IFRS International Management Accounting Standards, CAP/CIPA", "2011 Quality Assurance Engineer – Computer Academy SHAG"],
+  "softSkills": ["June 2026 – Certified SAFe® 6 Advanced Scrum Master", "2018 Scrum Fundamentals Certified, – on Srumstudy.com, ID 608570", "2017 Agile & Scrum Foundation – AgileAces", "2017 PMBOK & SBOK Training in Udemy.com", "2014 IFRS International Management Accounting Standards, CAP/CIPA", "2011 Quality Assurance Engineer – Computer Academy SHAG"],
   "languages": [
     { "name": "German", "level": "B2" },
     { "name": "English", "level": "B2" },
