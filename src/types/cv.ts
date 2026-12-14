@@ -52,6 +52,7 @@ export interface ExperienceItem {
 	start: string;
 	end: string;
 	description: string;
+	companyLink: string;
 }
 
 export interface EducationItem {

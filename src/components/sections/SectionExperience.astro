@@ -17,8 +17,10 @@ const { title, items } = Astro.props;
 			items.map((job) => (
 				<li class="experience-item">
 					<h4 class="experience-role">
-						{job.role} · {job.company}
+						{job.role}
 					</h4>
+					<a href={job.companyLink}><h4 class="experience-role">{job.company}	
+					</h4></a>
 					<p class="experience-meta">
 						{job.start} – {job.end}
 					</p>

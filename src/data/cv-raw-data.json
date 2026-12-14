@@ -1,7 +1,7 @@
 {
-  "cvLanguage": "en",
+  "cvLanguage": "German",
   "meta": {
-    "pageTitle": "Lorem Musterfrau — CV"
+    "pageTitle": "Liudmyla Schicker Lebenslauf"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
@@ -67,6 +67,7 @@
     {
       "role": "Scrum Master & Scrum Coach",
       "company": "Libertex Group (FinTech)",
+      "companyLink":"https://promo.libertex.com/",
       "start": "2021",
       "end": "2025",
       "description": "Facilitated Scrum ceremonies (sprint planning, retrospectives, daily standups, Demos) for 3 cross-functional teams delivering financial trading platform features. \nProzesstransformation, von Teams & kontinuierliche Prozessoptimierung."
@@ -74,6 +75,7 @@
     {
       "role": "Projektmanagerin & Teamleiterin Projektmanagement",
       "company": "Designing IT",
+      "companyLink":"https://www.designingit.com/",
       "start": "2018",
       "end": "2021",
       "description": "Kundenmanagement, Steuerung von Web-IT-Projekten & Ressourcenplanung, Budgetierung \nFührung und fachliche Begleitung des Projektmanagement-Teams."
@@ -81,6 +83,7 @@
     {
       "role": "Projektmanagerin & Niederlassungsleiterin",
       "company": "Speed & Function",
+      "companyLink":"https://www.speedandfunction.com/",
       "start": "2018",
       "end": "2015",
       "description": "Leitung der Niederlassung & strategische Projektsteuerung für Web \nKundenmanagement, Teamführung & agile Prozessentwicklung"
