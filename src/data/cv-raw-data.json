@@ -9,18 +9,18 @@
     "education": "Education",
     "keyFacts": "Key facts",
     "skills": "Skills",
-    "softSkills": "Soft Skills",
+    "softSkills": "Relevante Weiterbildungen & Zertifikate",
     "languages": "Languages",
     "generalInformation": "General Information"
   },
   "person": {
     "firstName": "Liudmyla",
-    "lastName": "Musterfrau",
-    "jobTitle": "Junior Web Developer",
-    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
-    "email": "lorem.musterfrau@email.com",
-    "phone": "+43 664 1234567",
-    "address": "Lorem ipsum 12, 8010 Graz"
+    "lastName": "Schicker",
+    "jobTitle": "Junior Data/Business Analyst",
+    "email": "liudmyla.galytska@gmail.com",
+    "phone": "+43 664 1357499",
+    "address": "Brauquartier 19, T 7, 8055 Graz",
+    "quote": "1998 – 2001 Nationale I.-I.-Metschnykow-Universität Odessa – Berufsausbildung Schwerpunkt: Rechnungswesen & Wirtschaftsprüfung | Berufsbezeichnung: Buchhalterin | Abschluss: Bachelor. \n 2001–2004 Nationale I.-I.-Metschnykow-Universität Odessa – Studium der Wirtschaftswissenschaften Schwerpunkt: Internationale Wirtschaftsbeziehungen | Berufsbezeichnung: Ökonomin | Abschluss: Magister | Bewertung durch das Bundesministerium für Frauen, Wissenschaft und Forschung am 29.06.2026: Bachelorstudium in internationalen Wirtschaftsbeziehungen"
   },
   "photo": {
     "src": "/images/me.png",
@@ -54,40 +54,94 @@
   ],
   "experience": [
     {
-      "role": "Intern Web Developer",
-      "company": "Beispiel GmbH",
-      "start": "2024-03",
-      "end": "2024-08",
-      "description": "Built landing pages with HTML and CSS, and fixed small UI bugs."
+      "role": "Technische Vorausbildung Kurs `Coding und more`",
+      "company": "ZAM Graz",
+      "start": "2026-10"
     },
     {
-      "role": "Retail Associate",
-      "company": "Shop AG",
-      "start": "2022-01",
-      "end": "2024-02",
-      "description": "Customer service and day-to-day team coordination."
+      "role": "Deutschkurse B1 und B2",
+      "company": "ÖIF",
+      "start": "2025",
+      "end": "2026"
+    },
+    {
+      "role": "Scrum Master & Scrum Coach",
+      "company": "Libertex Group (FinTech)",
+      "start": "2021",
+      "end": "2025",
+      "description": "Facilitated Scrum ceremonies (sprint planning, retrospectives, daily standups, Demos) for 3 cross-functional teams delivering financial trading platform features. \nProzesstransformation, von Teams & kontinuierliche Prozessoptimierung."
+    },
+    {
+      "role": "Projektmanagerin & Teamleiterin Projektmanagement",
+      "company": "Designing IT",
+      "start": "2018",
+      "end": "2021",
+      "description": "Kundenmanagement, Steuerung von Web-IT-Projekten & Ressourcenplanung, Budgetierung \nFührung und fachliche Begleitung des Projektmanagement-Teams."
+    },
+    {
+      "role": "Projektmanagerin & Niederlassungsleiterin",
+      "company": "Speed & Function",
+      "start": "2018",
+      "end": "2015",
+      "description": "Leitung der Niederlassung & strategische Projektsteuerung für Web \nKundenmanagement, Teamführung & agile Prozessentwicklung"
+    },
+    {
+      "role": " IFRS-Buchhalterin & Assistenz der Finanzleitung",
+      "company": "Continuum UA",
+      "start": "2012",
+      "end": "2015",
+      "description": "Finanzbuchhaltung & Berichterstattung nach IFRS \nErfolgreiche Planung und Durchführung der Datenmigration von QuickBooks zu Microsoft Dynamics \nUnterstützung bei Budgetierung, Controlling & Jahresabschlüssen."
+    },
+    {
+      "role": "Assistenz der Finanzleitung",
+      "company": "Provectus IT",
+      "start": "2010",
+      "end": "2012",
+      "description": "Finanzplanung & Liquiditätsmanagement, \nAbwicklung der gesamten Finanzbuchhaltung mit QuickBooks, \nBudgetkontrolle & Managementreporting, Cashflow"
+    },
+    {
+      "role": "Ökonomistin",
+      "company": "EpicentrIK",
+      "start": "2010",
+      "end": "2008",
+      "description": "Finanzadministration & Zahlungsverkehr, \nRechnungsprüfung & interne Berichterstattung"
+    },
+    {
+      "role": "Buchhalterin & leitende Buchhalterin",
+      "company": "Rostwerk (Bauunternehmen  und Stahlbetonwerk)",
+      "start": "2001",
+      "end": "2008",
+      "description": "Laufende Buchhaltung & Erstellung von Finanzberichten, \nKoordination buchhalterischer Abläufe"
     }
   ],
   "education": [
     {
-      "degree": "Web Development Course",
-      "school": "Digitalhilfe Academy",
-      "start": "2025-01",
-      "end": "2025-06",
-      "description": "HTML, CSS, JavaScript, and building a personal CV site."
+      "degree": "Nationale I.-I.-Metschnykow-Universität Odessa",
+      "school": "Abschluss: Magister",
+      "start": "2001",
+      "end": "2004",
+      "description": "Studium der Wirtschaftswissenschaften Schwerpunkt: Internationale Wirtschaftsbeziehungen | Berufsbezeichnung: Ökonomin | Bewertung durch das Bundesministerium für Frauen, Wissenschaft und Forschung am 29.06.2026: Bachelorstudium in internationalen Wirtschaftsbeziehungen"
+    },
+    {
+      "degree": "Nationale I.-I.-Metschnykow-Universität Odessa",
+      "school": "Abschluss: Bachelor",
+      "start": "2001",
+      "end": "1998",
+      "description": "Schwerpunkt: Rechnungswesen & Wirtschaftsprüfung | Berufsbezeichnung: Buchhalterin"
     }
   ],
-  "skills": ["HTML", "CSS", "JavaScript", "Lorem ipsum"],
-  "softSkills": ["Teamwork", "Communication", "Problem solving", "Lorem ipsum"],
+  "skills": ["Projektmanagementmethoden: Agile, Scrum, Kanban, Waterfall, XP, PMBOK, SAFe", "Projektmanagementtools: Jira, Redmine, Asana, Trello, Basecamp, Pivotal, Teamwork, Resource Guru", "CRM & Businesssoftware: HubSpot, NetSuite, QuickBooks, Microsoft Dynamics NAV", "Content-Management-Systeme: WordPress, Drupal, Craft CMS, ExpressionEngine, Shopify", "Weitere IT-Kenntnisse: Google Workspace, Excel, Toggl, Hubstaff, HelloSign"],
+  "softSkills": ["June 2026 – Certified SAFe® 6 Advanced Scrum Master", "2018 Scrum Fundamentals Certified, – on Srumstudy.com, ID 608570", "2017 Agile & Scrum Foundation – AgileAces", "2017 PMBOK & SBOK Training – https://www.udemy.com/certificate/UC-AHMUPDM6", "2014 IFRS International Management Accounting Standards, CAP/CIPA", "2011 Quality Assurance Engineer – Computer Academy SHAG"],
   "languages": [
-    { "name": "German", "level": "Native" },
-    { "name": "English", "level": "B2" }
+    { "name": "German", "level": "B2" },
+    { "name": "English", "level": "B2" },
+    { "name": "Serbo-Kroatisch", "level": "B2" },
+    { "name": "Ukrainisch und Russisch", "level": "Native" }
   ],
   "generalInformation": [
-    { "label": "Nationality", "value": "Lorem ipsum" },
-    { "label": "Birthdate", "value": "1995-06-15" },
     { "label": "Driving license", "value": "Class B" },
-    { "label": "Status", "value": "Lorem ipsum" }
+    { "label": "Kinder", "value": "1 Tochter, 17 Jahre alt" },
+    { "label": "Status", "value": "verheiratet" }
   ],
   "cvDownload": {
     "heading": "Download my CV",
